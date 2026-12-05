@@ -1,0 +1,20 @@
+{
+  "name": "wenmode",
+  "package": "wenmode",
+  "version": "1.0.0",
+  "title": "مكتبة wenmode — مكتبة wenmode للغة APL للغة APL",
+  "description": "مكتبة wenmode للغة APL. كلمات عربية للغة APL تلف حزمة wenmode.",
+  "entry": "wenmode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wenmode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wenmode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wenmode"
+}
