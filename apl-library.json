@@ -3,7 +3,7 @@
  "package": "wenmode",
  "version": "1.0.0",
  "title": "مكتبة wenmode للغة APL",
- "description": "مكتبة wenmode للغة APL. كلمات عربية للغة APL تلف حزمة wenmode.",
+ "description": "تحليل Markdown وتحويله بسرعة بأسماء عربية: التوجيهات والعقد.",
  "entry": "wenmode_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
